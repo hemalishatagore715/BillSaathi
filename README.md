@@ -17,8 +17,7 @@ Cart Optimizer is a full-stack checkout decision assistant that helps online sho
 
 ## Demo Video
 
-> **[Demo Video — Placeholder]**  
-> Add the recorded walkthrough link here before final submission (e.g., YouTube / Loom / Drive URL).
+> https://drive.google.com/file/d/1W6Z5av2T0FDIDJldHgka9BrA0FboRVe4/view?usp=sharing
 
 ---
 
