@@ -236,7 +236,7 @@ Edit `server/.env` and set your Sarvam API subscription key (never commit `serve
 
 ```env
 SARVAM_API_KEY=your_sarvam_api_subscription_key_here
-SARVAM_CONFIG_ID=01a2a98c-4337-74eb-9b30-26bf75db2739
+SARVAM_CONFIG_ID=your_sarvam_config_id_here
 SARVAM_BASE_URL=https://api.sarvam.ai
 SARVAM_UPLOAD_MODE=presigned
 SARVAM_REQUEST_TIMEOUT_MS=20000
