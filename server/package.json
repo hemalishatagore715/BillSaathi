@@ -1,0 +1,21 @@
+{
+  "name": "cart-optimizer-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express backend and deterministic optimization engine for Cart Optimizer",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.5.0"
+  }
+}
